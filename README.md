@@ -47,4 +47,4 @@ curl -fsSL https://ls.graphics/connect.sh | sh
 
 ## Licence
 
-See [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). It covers the skill and plugin files in this repo, not the ls.graphics service, mockups or renders: those follow the [ls.graphics Terms of Service](https://www.ls.graphics/terms-of-service).

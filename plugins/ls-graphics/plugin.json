@@ -5,7 +5,7 @@
   "description": "Put your screenshots, logos and designs into product mockups: phones, laptops, packaging, apparel and print, rendered in the ls.graphics cloud.",
   "author": {"name": "ls.graphics", "url": "https://www.ls.graphics"},
   "homepage": "https://www.ls.graphics",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "keywords": ["mockups", "design", "screenshots", "app-store", "branding", "packaging", "apparel", "print"],
   "extensions": {
     "com.openai": {

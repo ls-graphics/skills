@@ -41,4 +41,4 @@ connection is a key you can see and revoke at https://www.ls.graphics/profile/ap
 Website https://www.ls.graphics · Guides https://www.ls.graphics/guides · Support https://www.ls.graphics/contact ·
 Privacy https://www.ls.graphics/privacy-policy · Terms https://www.ls.graphics/terms-of-service
 
-See `LICENSE` for the terms of use.
+MIT, see `LICENSE`. The ls.graphics service, mockups and renders follow the [Terms of Service](https://www.ls.graphics/terms-of-service).

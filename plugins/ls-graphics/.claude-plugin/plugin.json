@@ -8,7 +8,7 @@
     "url": "https://www.ls.graphics"
   },
   "homepage": "https://www.ls.graphics",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "keywords": ["mockups", "design", "screenshots", "app-store", "branding", "packaging", "apparel", "print"],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://www.ls.graphics/guides",
