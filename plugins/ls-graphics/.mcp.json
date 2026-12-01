@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ls-graphics": {
+      "type": "http",
+      "url": "https://mcp.ls.graphics/mcp"
+    }
+  }
+}

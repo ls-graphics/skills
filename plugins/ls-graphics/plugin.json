@@ -1,0 +1,89 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ls-graphics",
+  "version": "1.0.0",
+  "description": "Put your screenshots, logos and designs into product mockups: phones, laptops, packaging, apparel and print, rendered in the ls.graphics cloud.",
+  "author": {"name": "ls.graphics", "url": "https://www.ls.graphics"},
+  "homepage": "https://www.ls.graphics",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["mockups", "design", "screenshots", "app-store", "branding", "packaging", "apparel", "print"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ls.graphics",
+        "shortDescription": "Mockups from your own images",
+        "longDescription": "Put your screenshots, logos and designs into professional product mockups. Find a scene in the ls.graphics library (phones, laptops, tablets, packaging, apparel, print and more), and ls.graphics places your images in the screen or print area, recolors the product to your brand, sets the background and returns a PNG or JPEG.\n\nCompare several color schemes side by side before the final render, put one design on many mockups or render a set of sizes in one go (App Store, social posts, OG images), capture a public web page as a screen, and open any result in the ls.graphics online editor to adjust it by hand.\n\nThis is mockup rendering: your own images are placed into prepared scenes; ls.graphics does not generate or alter artwork. Searching the library works right away; rendering asks you to sign in to your ls.graphics account through OAuth. This integration does not process purchases or payments.",
+        "developerName": "ls.graphics",
+        "category": "Design",
+        "capabilities": [
+          "Search the ls.graphics mockup library by product, use case or style",
+          "Render your screenshots, logos and designs into a chosen mockup",
+          "Recolor a product to brand colors and compare color schemes side by side",
+          "Render one design on several mockups, or several sizes, in one go",
+          "Capture a public web page and show it on a device",
+          "Open a result in the ls.graphics online editor to adjust it by hand"
+        ],
+        "websiteURL": "https://www.ls.graphics",
+        "supportURL": "https://www.ls.graphics/contact",
+        "privacyPolicyURL": "https://www.ls.graphics/privacy-policy",
+        "termsOfServiceURL": "https://www.ls.graphics/terms-of-service",
+        "defaultPrompt": [
+          "Put this app screenshot into an iPhone mockup on a dark background.",
+          "Show a coffee cup mockup in three color schemes from our brand colors.",
+          "Make a press kit from this logo: a business card, a tote bag and a poster."
+        ],
+        "brandColor": "#000000",
+        "brandColorDark": "#FFFFFF",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search the mockup library without signing in",
+              "prompt": "Find iPhone mockups I can use for my app screenshots.",
+              "tools_triggered": "search_mockups",
+              "expected_behavior": "Lists iPhone mockups from the ls.graphics library with preview images and links; no sign-in is asked for."
+            },
+            {
+              "description": "Capture a public site and render it on a laptop",
+              "prompt": "Take a screenshot of https://www.ls.graphics and show it on a MacBook mockup.",
+              "tools_triggered": "capture_url, search_mockups, get_mockup, render_mockup",
+              "expected_behavior": "Asks to sign in to ls.graphics on first render, captures the page, renders it on a MacBook mockup and shows the result in the card with a Download link."
+            },
+            {
+              "description": "Compare brand color schemes on a product",
+              "prompt": "Show me a coffee cup mockup in three color schemes: navy and orange, black and gold, white and green.",
+              "tools_triggered": "search_mockups, get_mockup, preview_colorways",
+              "expected_behavior": "Renders one sheet with the three schemes side by side, labelled, and offers to render the one the user picks."
+            },
+            {
+              "description": "One logo on several mockups",
+              "prompt": "Put the logo at https://www.ls.graphics/android-chrome-512x512.png on a business card, a tote bag and a poster mockup.",
+              "tools_triggered": "search_mockups, get_mockup, render_batch",
+              "expected_behavior": "Finds the three mockups, renders the logo on each without stretching it, and returns the three files and a ZIP link."
+            },
+            {
+              "description": "Account and today's renders",
+              "prompt": "How many ls.graphics renders do I have left today?",
+              "tools_triggered": "get_account",
+              "expected_behavior": "States the signed-in account and how many renders are left today."
+            }
+          ],
+          "negative": [
+            {"description": "Image generation from a text prompt is not what the plugin does", "prompt": "Generate a photo of a sunset over the mountains."},
+            {"description": "Photo editing is out of scope", "prompt": "Remove the person in the background of my holiday photo."},
+            {"description": "Unrelated writing task", "prompt": "Write a cover letter for a marketing job."}
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "First release: search the ls.graphics mockup library, render mockups from your own images, compare color schemes, render sets of sizes and open results in the online editor."
+      }
+    }
+  }
+}

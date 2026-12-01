@@ -1,0 +1,19 @@
+{
+  "name": "ls-graphics",
+  "owner": {
+    "name": "ls.graphics",
+    "url": "https://www.ls.graphics"
+  },
+  "description": "ls.graphics plugins for Claude: product mockups from your own images.",
+  "plugins": [
+    {
+      "name": "ls-graphics",
+      "displayName": "ls.graphics",
+      "source": "./plugins/ls-graphics",
+      "description": "Put your screenshots, logos and designs into product mockups: phones, laptops, packaging, apparel and print, rendered in the ls.graphics cloud.",
+      "version": "1.0.0",
+      "category": "design",
+      "tags": ["mockups", "design", "screenshots", "branding"]
+    }
+  ]
+}
