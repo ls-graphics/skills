@@ -10,12 +10,15 @@ how to run a job: read the brief, pick the scene, prepare the images, render, an
 
 - Find a mockup in the ls.graphics library: phones, laptops, tablets, packaging, apparel, print and more.
 - Render it with your own screenshots, logos and colors, as PNG or JPEG.
+- Make an animated video of your site or app on a device, or a 3D shot, from a Live or Studio scene.
 - Compare several color schemes side by side before the final render.
 - Render one design on several mockups, or a set of sizes (App Store, social posts, OG images), in one go.
 - Capture a public web page and show it on a device.
 - Open any result in the ls.graphics online editor to adjust it by hand.
 
-ls.graphics places your own images into prepared scenes; it does not generate or alter artwork.
+ls.graphics places your own images into prepared scenes; it does not generate or alter artwork. Renders run on your own
+computer when the ls.graphics helper is paired with your account (`npx -y @ls.graphics/connect@latest` sets it up), otherwise
+in the ls.graphics cloud.
 
 ## Sign-in
 
@@ -27,6 +30,7 @@ connection is a key you can see and revoke at https://www.ls.graphics/profile/ap
 - Claude Code: `/plugin marketplace add ls-graphics/skills`, then `/plugin install ls-graphics@ls-graphics`.
 - claude.ai and the Claude app: Customize → Plugins → Add → Add marketplace (`ls-graphics/skills`), or Upload plugin (a ZIP of
   this folder); then open the plugin's Connectors tab and press Connect.
+- The skill alone, for any agent that reads skills: `npx skills add ls-graphics/skills`.
 - Any other MCP client: add the server URL `https://mcp.ls.graphics/mcp`, or run `npx -y @ls.graphics/connect@latest`.
 
 ## Example prompts

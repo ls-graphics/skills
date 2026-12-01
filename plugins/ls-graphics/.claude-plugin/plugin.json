@@ -1,8 +1,8 @@
 {
   "name": "ls-graphics",
   "displayName": "ls.graphics",
-  "version": "1.0.0",
-  "description": "Put your screenshots, logos and designs into product mockups: phones, laptops, packaging, apparel and print, rendered in the ls.graphics cloud.",
+  "version": "1.1.0",
+  "description": "Put your screenshots, logos and designs into product mockups (phones, laptops, packaging, apparel and print) and animated device videos, rendered on your own computer with the ls.graphics helper, or in the ls.graphics cloud.",
   "author": {
     "name": "ls.graphics",
     "url": "https://www.ls.graphics"

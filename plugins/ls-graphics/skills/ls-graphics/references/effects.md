@@ -1,6 +1,6 @@
-# Effects
+# Effects and motion
 
-When: the person wants a look on a render: softer, moodier, retro, ready for a social post, a reflection on the screen.
+When: the person wants a look on a render (softer, moodier, retro, ready for a social post, a reflection on the screen) or asks how a Live or Studio scene moves.
 
 Static mockups and Studio scenes have different effect sets, set in different places:
 
@@ -23,3 +23,10 @@ Recipes (start here and look at the preview):
 - Reflection on the glass: Studio `overrides: {screen: {reflection: 30}}` (20 to 40 reads as glass without hiding the screen).
 
 Change one thing at a time and leave out what the person did not ask about.
+
+## Motion (Live and Studio)
+
+- Live scenes and Studio presets play their own animation: leave `motion` out.
+- A film (`motion {type: "film"}`, a recipe or beats from list_poses) only when the person asks for a camera sequence, particular
+  angles, or a length or mood; `motion {type: "preset", duration_s}` only to change the length. No free camera paths or keyframes.
+- A Studio model (not a preset) has no animation, only a held angle: offer a preset of the same device through `device`.
